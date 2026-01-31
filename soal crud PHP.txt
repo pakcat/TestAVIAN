@@ -1,0 +1,9 @@
+Soal :
+Bikin CRUD untuk data TTH + Customer berikut
+
+- CustomerTTHDetail dapat mengganti jumlah dan jenis hadiahnya ( emas pasti unitnya buah sedangkan voucher pasti lembar)
+- CustomerTTH dan Customer tidak bisa di edit edit hanya bisa read, insert dan delete.
+- Tampilkan hadiah + nama toko ([Customer]) dari tth ([CustomerTTH]) tersebut, ada tombol detail yang menampilkan [CustomerTTHDetail] dari kode tth di [CustomerTTH]
+- Bisa menambahkan customer, TTH ( TTH ditambahkan beserta dengan tth detailnya )
+- Jika tampilan menarik bisa jadi point + dan jika ada yang bisa di kembangkan bisa jadi point +
+

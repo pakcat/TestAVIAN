@@ -1,0 +1,67 @@
+USE [Test]
+GO
+/****** Object:  Table [dbo].[A]    Script Date: 26-09-2022 12:34:24 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[A](
+[Kode Baru] [nvarchar](50) NOT NULL,
+[Kode Lama] [nvarchar](50) NOT NULL
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[B]    Script Date: 26-09-2022 12:34:24 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[B](
+[Kode Toko] [nvarchar](50) NOT NULL,
+[Nominal Transaksi] [numeric](18, 0) NOT NULL
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[C]    Script Date: 26-09-2022 12:34:24 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[C](
+[Kode Toko] [nvarchar](50) NOT NULL,
+[Area Sales] [nvarchar](50) NOT NULL
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[D]    Script Date: 26-09-2022 12:34:24 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[D](
+[Kode Sales] [nvarchar](50) NOT NULL,
+[Nama Sales] [nvarchar](50) NOT NULL,
+[Area] [varchar](1) NULL
+) ON [PRIMARY]
+GO
+INSERT [dbo].[A] ([Kode Baru], [Kode Lama]) VALUES (N'1', N'6')
+INSERT [dbo].[A] ([Kode Baru], [Kode Lama]) VALUES (N'2', N'')
+INSERT [dbo].[A] ([Kode Baru], [Kode Lama]) VALUES (N'3', N'7')
+INSERT [dbo].[A] ([Kode Baru], [Kode Lama]) VALUES (N'4', N'9')
+INSERT [dbo].[A] ([Kode Baru], [Kode Lama]) VALUES (N'5', N'8')
+GO
+INSERT [dbo].[B] ([Kode Toko], [Nominal Transaksi]) VALUES (N'1', CAST(1000 AS Numeric(18, 0)))
+INSERT [dbo].[B] ([Kode Toko], [Nominal Transaksi]) VALUES (N'2', CAST(1000 AS Numeric(18, 0)))
+INSERT [dbo].[B] ([Kode Toko], [Nominal Transaksi]) VALUES (N'4', CAST(1000 AS Numeric(18, 0)))
+INSERT [dbo].[B] ([Kode Toko], [Nominal Transaksi]) VALUES (N'6', CAST(1000 AS Numeric(18, 0)))
+INSERT [dbo].[B] ([Kode Toko], [Nominal Transaksi]) VALUES (N'7', CAST(1000 AS Numeric(18, 0)))
+GO
+INSERT [dbo].[C] ([Kode Toko], [Area Sales]) VALUES (N'1', N'A')
+INSERT [dbo].[C] ([Kode Toko], [Area Sales]) VALUES (N'2', N'A')
+INSERT [dbo].[C] ([Kode Toko], [Area Sales]) VALUES (N'3', N'A')
+INSERT [dbo].[C] ([Kode Toko], [Area Sales]) VALUES (N'4', N'B')
+INSERT [dbo].[C] ([Kode Toko], [Area Sales]) VALUES (N'5', N'B')
+GO
+INSERT [dbo].[D] ([Kode Sales], [Nama Sales], [Area]) VALUES (N'A1', N'Alpha', N'A')
+INSERT [dbo].[D] ([Kode Sales], [Nama Sales], [Area]) VALUES (N'A2', N'Blue', N'A')
+INSERT [dbo].[D] ([Kode Sales], [Nama Sales], [Area]) VALUES (N'A3', N'Charlie', N'A')
+INSERT [dbo].[D] ([Kode Sales], [Nama Sales], [Area]) VALUES (N'B1', N'Delta', N'B')
+INSERT [dbo].[D] ([Kode Sales], [Nama Sales], [Area]) VALUES (N'B2', N'Echo', N'B')
+GO
